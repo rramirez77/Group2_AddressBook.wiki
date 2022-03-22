@@ -5,6 +5,7 @@ https://lucid.app/lucidchart/42587da6-a156-43d8-81b9-4a02688a4119/edit?invitatio
 
 
 +Code Design
-image::https://user-images.githubusercontent.com/70995300/159583742-85a1ef31-2848-4021-886d-7891280db994.jpg[Group 2 Address Book UML Class Diagram]
+image::https://user-images.githubusercontent.com/70995300/159583742-85a1ef31-2848-4021-886d-7891280db994.jpg
+[Group 2 Address Book UML Class Diagram]
 
 ```
