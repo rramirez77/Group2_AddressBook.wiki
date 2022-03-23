@@ -6,7 +6,5 @@ https://lucid.app/lucidchart/42587da6-a156-43d8-81b9-4a02688a4119/edit?invitatio
 ```diff
 +Code Design
 ```
-![Group 2 AddressBook](https://user-images.githubusercontent.com/70995300/159637855-9c8b8dbf-1847-4342-8ddc-53edf7226f60.jpg)
-
-
+![Group2_AddressBook](https://user-images.githubusercontent.com/70995300/159638141-d23842c7-a22b-47a3-8443-f1e2d3ab930c.jpg)
 
