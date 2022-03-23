@@ -6,5 +6,5 @@ https://lucid.app/lucidchart/42587da6-a156-43d8-81b9-4a02688a4119/edit?invitatio
 ```diff
 +Code Design
 ```
-image::https://user-images.githubusercontent.com/70995300/159583742-85a1ef31-2848-4021-886d-7891280db994.jpg
-[Group 2 Address Book UML Class Diagram]
+![Group2_AddressBook](https://user-images.githubusercontent.com/70995300/159632984-b74ce697-e6f4-48dc-9aee-6b6d5f24bd07.jpg)
+
