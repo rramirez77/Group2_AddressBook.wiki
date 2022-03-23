@@ -6,16 +6,18 @@ All features of the program (adding to and removing from database and local memo
 ```diff
 +List of Classes:
 ```
-Addition: Adds an entry into the address book. O(1)
+Address: This class creates an address. It gets the street, city, state and zip code to create an address.
 
-Removal: Finds and removes an entry via last name from the address book. O(n)
+AddressBook: This class creates an address book of address entries. It uses a tree map to add, remove and find entries in local memory with an efficiency of O(log(n)).
 
-Find: Finds an entry via last name from the address book. O(n)
+AddressEntry: This class creates an address entry. It has the variables: name, address, phone, email, and id to create an AddressEntry.
 
-Automatic Listing: Upon opening the program, automatically prints the current list of entries in the address book. O(1)
+Name: This class creates a Name. It has the variables: firstName and LastName to create a full name.
 
-Edit: Edit an existing entry. O(1)
+activePanel: This class creates the panel for our GUI
+
+AddressBookApplication: This class is the GUI for the address book application. It provides the user a GUI that displays all the current entries in the ADDRESSENTRYTABLE and lets the user to search, add, edit and remove entries. All the entries that are added are added to the database and into the tree map. It also updates both the database and tree map when an entry is deleted or edited. When searching for an entry, it is only searching in local memory. 
+
 ```diff
 +Scrum Board
 ```
-WIP
